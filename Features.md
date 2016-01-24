@@ -1,0 +1,1 @@
+`CTAssetsPickerController` is a highly customisable iOS control. Most of the features are demonstrated in the [demo app](https://github.com/chiunam/CTAssetsPickerController/wiki/Running-demo-app).
