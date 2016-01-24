@@ -9,6 +9,7 @@
     6. [Localisation](Localisation)
     7. [UI Customisation](UI-Customisation)
     8. [Custom Grid View Layout](CollectionView-Layout-Customisation)
+    9. [FAQs](FAQs)
 
 2. version 2.x.x
     1. [Manual Setup (v2.x.x)](Manual-Setup-(v2)) 
